@@ -1,0 +1,17 @@
+local WindUI = loadstring(game:HttpGet("https://github.com/Footagesus/WindUI/releases/latest/download/main.lua"))()
+
+local Window = WindUI:CreateWindow({
+    Title = "",
+    Folder = "MyTestHub",
+    Size = UDim2.fromOffset(500, 400),
+    Theme = "Dark",
+    ToggleKey = Enum.KeyCode.RightShift, -- ปุ่มสำหรับกดเปิด/ปิด UI (Right Shift)
+    KeySystem = {
+        Title = "ระบบคีย์",
+        Note = "กรุณาใส่คีย์ก่อนเข้าหน้าหลัก",
+        Key = { "462023" },
+        SaveKey = false, -- ไม่บันทึกคีย์ ต้องใส่ใหม่ทุกครั้ง
+    },
+})
+
+local Tab = Window:Section({ Title = "หน้าหลัก" }):Tab({ Title = "" })
